@@ -1,0 +1,11 @@
+# Python environment and cache
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets: NEVER on GitHub
+.env
+
+# Private notes (contract, personal checks)
+private/
